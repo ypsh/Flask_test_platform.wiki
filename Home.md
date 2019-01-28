@@ -1,4 +1,4 @@
-# <font color='green'>Flask_test_platform</font>
+ # <font color='green'>Flask_test_platform</font>
 ## 简介
 flask_test_platform基于flask能快速构建web服务的特性，构建一个对测试人员友好的平台。致力于提高项目组的整体工作效率。
 
@@ -14,26 +14,24 @@ flask_test_platform基于flask能快速构建web服务的特性，构建一个�
 集成UI自动化报告，定时任务等（开发中。。。。）
 
 ##  现有功能演示
-
-腾讯的服务器，只有1M带宽，首次加载有点慢。
-
 在线演示地址：http://119.27.173.43/
 
 测试账号：Admin
 
 密码：123456
+## 项目地址
+https://github.com/ypsh/Flask_test_platform
 
 #### 登录
-![avatar](/static/images/login.png)
-
+![avatar](https://user-gold-cdn.xitu.io/2018/10/31/166c90378d08a75b?w=1409&h=755&f=png&s=640945)
 #### DashBoard
-![avatar](/static/images/dashboard.png)
+![avatar](https://user-gold-cdn.xitu.io/2018/10/31/166c9079eaf345f6?w=1888&h=824&f=png&s=107265)
 #### 测试用例
-![avatar](/static/images/testcase.png)
+![avatar](https://user-gold-cdn.xitu.io/2018/10/31/166c907cf132a870?w=1885&h=678&f=png&s=159894)
 #### 测试报告
-![avatar](/static/images/report.png)
+![avatar](https://user-gold-cdn.xitu.io/2018/10/31/166c907b56f782e6?w=1878&h=822&f=png&s=194276)
 #### Admin管理
-![avatar](/static/images/admin.png)
+![avatar](https://user-gold-cdn.xitu.io/2018/10/31/166c907e1d6a2de9?w=1152&h=719&f=png&s=127921)
 
 ## 环境
 python3.6
@@ -81,9 +79,7 @@ deactivate命令取消已激活的虚拟环境
 运行后本地访问：localhost：5001
 如果运行包包缺失，请手动安装缺失的包
 ## 已开发完成功能
-![avatar](/static/images/测试平台.png)
+![avatar](https://user-gold-cdn.xitu.io/2018/10/31/166c90806f2c5860?w=1858&h=1046&f=png&s=210446)
 
 ## 联系
 各位看官，有好的建议或疑问，请联系：qianmengtmc@163.com、ypsh@live.com
-
-后续在这里更新教程（掘金）：https://juejin.im/user/5bd0f4826fb9a05ce46a0ac5/posts
